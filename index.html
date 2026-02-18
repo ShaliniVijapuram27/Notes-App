@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Notes App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>My Notes</h1>
+
+    <div class="note-input">
+
+        <!-- Toolbar -->
+        <div class="toolbar">
+            <button onclick="format('bold')">Bold</button>
+            <button onclick="format('italic')">Italic</button>
+            <button onclick="format('underline')">Underline</button>
+            <button onclick="format('insertUnorderedList')">List</button>
+        </div>
+
+        <!-- Rich Text Editor -->
+        <div id="noteText" contenteditable="true"
+             class="editor"
+             placeholder="Write a note..."></div>
+
+        <button onclick="addNote()">Add Note</button>
+    </div>
+
+    <div id="notesContainer" class="notes"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

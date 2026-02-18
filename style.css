@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Unique Background */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff9966, #ff5e62);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main Container */
+.container {
+    width: 95%;
+    max-width: 600px;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #ff5e62;
+}
+
+/* ===== Toolbar ===== */
+.toolbar {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 8px;
+}
+
+.toolbar button {
+    flex: 1;
+    padding: 6px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: #ffe0d3;
+}
+
+.toolbar button:hover {
+    background: #ffd0bf;
+}
+
+/* ===== Rich Text Editor ===== */
+.editor {
+    width: 100%;
+    min-height: 120px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 10px;
+    overflow-y: auto;
+}
+
+.editor:empty:before {
+    content: "Write a note...";
+    color: gray;
+}
+
+/* Add Button */
+.note-input button {
+    margin-top: 5px;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #ff5e62, #ff9966);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.note-input button:hover {
+    opacity: 0.9;
+}
+
+/* Notes Container */
+.notes {
+    margin-top: 20px;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+/* Individual Note */
+.note {
+    background: #ffe0d3;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Note Content */
+.note-content {
+    margin-bottom: 8px;
+}
+
+/* Delete Button */
+.note button {
+    align-self: flex-end;
+    background: #ff5e62;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.note button:hover {
+    opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .container {
+        padding: 15px;
+    }
+}
